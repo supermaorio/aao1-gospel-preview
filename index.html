@@ -1,117 +1,74 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#090909">
-<title>Whose Hands Is It In? | Gospel Presentation</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080808">
+<title>It Depends on Whose Hands It's In | AAO1 Gospel Presentation</title>
 <style>
-:root{--red:#f02b13;--gold:#ffd45a;--ink:#080808;--paper:#f6f5f1;--muted:#aaa}
-*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:var(--ink);color:#fff;font-family:Inter,Arial,Helvetica,sans-serif;overflow:hidden}
-button{font:inherit}.stage{height:100dvh;width:100%;position:relative;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 48%,#242424 0,#0a0a0a 68%)}
-.slide{display:none;width:min(100vw,177.78dvh);height:min(100dvh,56.25vw);min-height:0;position:relative;overflow:hidden;padding:clamp(24px,5vw,78px);isolation:isolate}
-.slide.active{display:flex;flex-direction:column;justify-content:center;animation:enter .38s ease both}
-@keyframes enter{from{opacity:.25;transform:translateY(10px)}to{opacity:1;transform:none}}
-.slide:after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 50% 48%,#222 0,transparent 68%)}
-.kicker{font-size:clamp(12px,1.7vw,22px);font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#ddd}
-h1,h2,p{margin:0}h1{font-size:clamp(42px,8.4vw,124px);line-height:.9;letter-spacing:-.055em;font-weight:950;text-transform:uppercase}
-h2{font-size:clamp(30px,5.3vw,76px);line-height:1.02;letter-spacing:-.04em;font-weight:900}
-.red{color:var(--red)}.gold{color:var(--gold)}.white{color:#fff}
-.sub{font-size:clamp(18px,2.5vw,36px);line-height:1.25;font-weight:700;margin-top:clamp(18px,3vw,38px)}
-.big-number{font-size:clamp(42px,7vw,100px);font-weight:950;letter-spacing:-.04em;color:var(--red);margin-top:12px}
-.center{text-align:center;align-items:center}.split{display:grid;grid-template-columns:1fr 1fr;gap:3vw;align-items:center;height:100%}
-.copy{max-width:680px}.art{height:100%;display:grid;place-items:center;position:relative}
-.symbol{font-size:clamp(110px,23vw,310px);filter:drop-shadow(0 20px 22px #000);line-height:1}
-.hand{width:min(58vw,700px);height:auto;opacity:.83;filter:grayscale(1);max-height:48vh}
-.handline{fill:#c9c9c9}.statement{font-size:clamp(25px,4vw,58px);line-height:1.08;font-weight:850;max-width:1000px}
-.brandline{margin-top:clamp(22px,4vh,48px);font-size:clamp(13px,1.5vw,20px);font-weight:800;letter-spacing:.15em}
-.brandline strong{font-size:1.8em;color:var(--red);letter-spacing:.04em;display:block}
-.eyebrow{font-size:clamp(13px,1.7vw,23px);letter-spacing:.14em;font-weight:800;text-transform:uppercase;color:#bbb;margin-bottom:18px}
-.soft{color:#cfcfcf}.highlight{color:var(--red)}
-.footer{position:fixed;left:0;right:0;bottom:0;height:58px;display:flex;align-items:center;justify-content:space-between;padding:0 22px;background:linear-gradient(transparent,rgba(0,0,0,.86));z-index:5;gap:12px}
-.controls{display:flex;align-items:center;gap:8px}.ctrl{border:1px solid #ffffff40;background:#171717;color:white;border-radius:99px;padding:9px 14px;cursor:pointer;font-size:13px}.ctrl:hover{border-color:var(--red);background:#242424}.ctrl:disabled{opacity:.35;cursor:not-allowed}
-.counter{font-variant-numeric:tabular-nums;color:#bbb;font-size:13px;min-width:70px;text-align:center}.track{height:3px;background:#ffffff24;position:fixed;bottom:58px;left:0;right:0;z-index:6}.fill{height:100%;width:5%;background:var(--red);transition:width .25s}
-.hint{font-size:12px;color:#888}.corner{position:absolute;top:22px;right:26px;color:#777;font-size:11px;letter-spacing:.14em}
-.prompt{border-left:4px solid var(--red);padding:14px 20px;margin-top:30px;background:#ffffff0b;font-size:clamp(17px,2vw,26px);line-height:1.35;max-width:850px}
-.question{font-size:clamp(32px,6.5vw,92px);font-weight:950;line-height:.98;max-width:1100px}
-.handprint{position:absolute;inset:auto 0 4% 0;display:flex;justify-content:center;opacity:.13;pointer-events:none}
-.handprint svg{width:min(75vw,850px)}
-@media(max-aspect-ratio:1/1){.slide{width:100vw;height:100dvh;padding:8vw}.split{grid-template-columns:1fr;grid-template-rows:auto 1fr;gap:0}.art{min-height:28vh}.symbol{font-size:clamp(90px,30vw,220px)}.hand{max-height:28vh}.copy{max-width:none}.footer{padding:0 12px}.hint{display:none}.corner{top:14px;right:14px}}
-@media(prefers-reduced-motion:reduce){.slide.active{animation:none}*{scroll-behavior:auto!important;transition:none!important}}
+:root{color-scheme:dark;--red:#ef2d13}
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#080808;color:#fff;font-family:Arial,Helvetica,sans-serif}
+.presentation{height:100dvh;width:100vw;display:grid;place-items:center;background:radial-gradient(ellipse at center,#1b1b1b 0,#080808 72%)}
+.slide{display:none;width:min(100vw,133.333dvh);height:min(100dvh,75vw);position:relative;align-items:center;justify-content:center}
+.slide.active{display:flex;animation:fade .25s ease}
+.slide img{display:block;width:100%;height:100%;object-fit:contain}
+@keyframes fade{from{opacity:.5}to{opacity:1}}
+.progress{position:fixed;bottom:58px;left:0;right:0;height:3px;background:#ffffff30;z-index:5}
+.progress span{display:block;height:100%;width:5%;background:var(--red);transition:width .2s}
+.footer{position:fixed;bottom:0;left:0;right:0;height:58px;padding:0 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;background:linear-gradient(transparent,#050505 45%);z-index:6}
+.hint{font-size:12px;color:#aaa}
+.controls{display:flex;align-items:center;gap:8px}
+button{border:1px solid #ffffff45;background:#171717;color:#fff;border-radius:30px;padding:9px 15px;font-size:13px;cursor:pointer}
+button:hover{border-color:var(--red)}
+button:disabled{opacity:.35;cursor:not-allowed}
+.counter{font-size:13px;color:#ccc;min-width:65px;text-align:center;font-variant-numeric:tabular-nums}
+@media(max-width:600px){.footer{padding:0 10px}.hint{display:none}.slide{width:100vw;height:calc(100dvh - 58px)}}
+@media(prefers-reduced-motion:reduce){.slide.active{animation:none}*{transition:none!important}}
 </style>
 </head>
 <body>
-<main class="stage" aria-label="Interactive gospel presentation">
-<section class="slide active center" data-title="Opening">
-<div class="handprint"><svg viewBox="0 0 600 300" aria-hidden="true"><path class="handline" d="M85 190Q45 165 54 135Q65 108 91 128L166 168 151 73Q148 45 173 43Q197 42 201 71L220 154 226 35Q229 8 255 12Q279 15 277 42L278 153 303 49Q310 23 333 32Q355 40 347 66L326 165 373 94Q391 70 410 88Q428 106 409 128L365 202Q337 263 253 273Q151 286 85 190Z"/></svg></div>
-<div class="kicker">It depends on whose</div><h1 class="red">Hands</h1><div class="sub" style="margin-top:8px;font-weight:400;letter-spacing:.12em">IT’S IN</div>
-</section>
-<section class="slide center" data-title="Basketball">
-<div class="eyebrow">A</div><h2 class="red">Basketball</h2><div class="sub">in my hands,</div><p class="statement" style="margin-top:7vh;color:#eee">is worth about</p><div class="big-number">₱1,400.00</div><div class="art"><div class="symbol">🏀</div></div>
-</section>
-<section class="slide split" data-title="LeBron James">
-<div class="copy"><div class="statement">A basketball in <span class="gold">LeBron James’</span> hands is worth about</div><div class="big-number gold">₱4.2 Billion</div><div class="brandline">IT DEPENDS ON WHOSE<strong>HANDS</strong>IT’S IN</div></div><div class="art"><div class="symbol">🏀</div></div>
-</section>
-<section class="slide center" data-title="Baseball">
-<div class="eyebrow">A</div><h2 class="red">Baseball</h2><div class="sub">in my hands,</div><p class="statement" style="margin-top:7vh;color:#eee">is worth about</p><div class="big-number">₱448.00</div><div class="art"><div class="symbol">⚾</div></div>
-</section>
-<section class="slide split" data-title="Jacob deGrom">
-<div class="copy"><div class="statement">A baseball in <span class="gold">Jacob deGrom’s</span> hands is worth about</div><div class="big-number gold">₱1.5 Billion</div><div class="brandline">IT DEPENDS ON WHOSE<strong>HANDS</strong>IT’S IN</div></div><div class="art"><div class="symbol">⚾</div></div>
-</section>
-<section class="slide center" data-title="Tennis racket">
-<div class="eyebrow">A</div><h2 class="red">Tennis racket</h2><div class="sub">in my hands,</div><p class="statement" style="margin-top:7vh;color:#eee">is worth about</p><div class="big-number">₱4,200.00</div><div class="art"><div class="symbol">🎾</div></div>
-</section>
-<section class="slide split" data-title="Venus Williams">
-<div class="copy"><div class="statement">A tennis racket in <span class="gold">Venus Williams’</span> hands is worth about</div><div class="big-number gold">₱2.2 Billion</div><div class="brandline">IT DEPENDS ON WHOSE<strong>HANDS</strong>IT’S IN</div></div><div class="art"><div class="symbol">🎾</div></div>
-</section>
-<section class="slide center" data-title="Rod">
-<div class="eyebrow">A</div><h2 class="red">Rod</h2><div class="sub">in my hands,</div><div class="statement" style="margin-top:8vh">will keep away a<br>wild animal.</div><div class="art"><div class="symbol">🪵</div></div>
-</section>
-<section class="slide split" data-title="Moses">
-<div class="copy"><div class="statement">A rod in <span class="red">Moses’ hands</span> will part a mighty sea.</div><div class="brandline">IT DEPENDS ON WHOSE<strong>HANDS</strong>IT’S IN</div></div><div class="art"><div class="symbol">🌊</div></div>
-</section>
-<section class="slide center" data-title="Slingshot">
-<div class="eyebrow">A</div><h2 class="red">Slingshot</h2><div class="sub">in my hands,</div><div class="statement" style="margin-top:8vh">is a<br>kid’s toy.</div><div class="art"><div class="symbol">🪀</div></div>
-</section>
-<section class="slide split" data-title="David">
-<div class="copy"><div class="statement">A slingshot in <span class="red">David’s hands</span> is a mighty weapon.</div><div class="brandline">IT DEPENDS ON WHOSE<strong>HANDS</strong>IT’S IN</div></div><div class="art"><div class="symbol">🪨</div></div>
-</section>
-<section class="slide center" data-title="Two fish and five loaves">
-<h2 class="red">2 fish &amp; 5 loaves<br>of bread</h2><div class="sub">in my hands,</div><div class="statement" style="margin-top:7vh">is a couple of<br>fish sandwiches.</div><div class="art"><div class="symbol">🥖🐟</div></div>
-</section>
-<section class="slide split" data-title="Jesus feeds five thousand">
-<div class="copy"><div class="statement">Two fish and five loaves of bread in <span class="red">Jesus’ hands</span> fed five thousand people.</div><div class="brandline">IT DEPENDS ON WHOSE<strong>HANDS</strong>IT’S IN</div></div><div class="art"><div class="symbol">🐟🍞</div></div>
-</section>
-<section class="slide center" data-title="Nails">
-<h2 class="red">Nails</h2><div class="sub">in my hands,</div><div class="statement" style="margin-top:8vh">could produce a<br>birdhouse.</div><div class="art"><div class="symbol">🔨</div></div>
-</section>
-<section class="slide split" data-title="Jesus brings salvation">
-<div class="copy"><div class="statement">Nails in <span class="red">Jesus’ hands</span> will bring salvation to the whole world.</div><div class="brandline">IT DEPENDS ON WHOSE<strong>HANDS</strong>IT’S IN</div></div><div class="art"><div class="symbol">✝</div></div>
-</section>
-<section class="slide center" data-title="The point">
-<div class="kicker">As you can see...</div><h2 style="max-width:1050px;margin-top:28px">It depends on <span class="red">whose hands</span> it’s in.</h2><div class="art"><div class="symbol">🤲</div></div>
-</section>
-<section class="slide center" data-title="Entrust it to God">
-<div class="kicker">So put your</div><h2 style="max-width:1050px;margin-top:22px">concerns, worries, fears, hopes, families and relationships</h2><div class="sub">in God’s hands because...</div><div class="prompt">The message of this presentation: what is placed in God’s hands is in the hands of the One who is able to do what human hands cannot.</div>
-</section>
-<section class="slide center" data-title="Whose hands">
-<div class="kicker">It depends on whose</div><h1 class="red">Hands</h1><div class="sub" style="font-weight:400;letter-spacing:.12em">IT’S IN</div><div class="art"><div class="symbol">🤲</div></div>
-</section>
-<section class="slide center" data-title="The message is in your hands">
-<div class="kicker">This</div><h1 class="red" style="font-size:clamp(48px,10vw,145px)">Message</h1><div class="sub">is now in your hands...</div><div class="art"><div class="symbol">✋</div></div>
-</section>
-<section class="slide center" data-title="Your response">
-<div class="question">What will <span class="red">YOU</span><br>do about it?</div><div class="sub soft">The message is in your hands. What will your response be?</div><div class="prompt" style="text-align:left">Pause and invite a response. Give the listener room to ask questions, reflect, and consider placing their trust in God.</div>
-</section>
+<main class="presentation" aria-label="Whose Hands gospel presentation">
+<section class="slide active" aria-hidden="false"><img src="slides/slide-01.jpg" alt="Original Gospel presentation PDF slide 1 of 20" fetchpriority="high" loading="eager"></section>
+<section class="slide" aria-hidden="true"><img src="slides/slide-02.jpg" alt="Original Gospel presentation PDF slide 2 of 20"  loading="lazy"></section>
+<section class="slide" aria-hidden="true"><img src="slides/slide-03.jpg" alt="Original Gospel presentation PDF slide 3 of 20"  loading="lazy"></section>
+<section class="slide" aria-hidden="true"><img src="slides/slide-04.jpg" alt="Original Gospel presentation PDF slide 4 of 20"  loading="lazy"></section>
+<section class="slide" aria-hidden="true"><img src="slides/slide-05.jpg" alt="Original Gospel presentation PDF slide 5 of 20"  loading="lazy"></section>
+<section class="slide" aria-hidden="true"><img src="slides/slide-06.jpg" alt="Original Gospel presentation PDF slide 6 of 20"  loading="lazy"></section>
+<section class="slide" aria-hidden="true"><img src="slides/slide-07.jpg" alt="Original Gospel presentation PDF slide 7 of 20"  loading="lazy"></section>
+<section class="slide" aria-hidden="true"><img src="slides/slide-08.jpg" alt="Original Gospel presentation PDF slide 8 of 20"  loading="lazy"></section>
+<section class="slide" aria-hidden="true"><img src="slides/slide-09.jpg" alt="Original Gospel presentation PDF slide 9 of 20"  loading="lazy"></section>
+<section class="slide" aria-hidden="true"><img src="slides/slide-10.jpg" alt="Original Gospel presentation PDF slide 10 of 20"  loading="lazy"></section>
+<section class="slide" aria-hidden="true"><img src="slides/slide-11.jpg" alt="Original Gospel presentation PDF slide 11 of 20"  loading="lazy"></section>
+<section class="slide" aria-hidden="true"><img src="slides/slide-12.jpg" alt="Original Gospel presentation PDF slide 12 of 20"  loading="lazy"></section>
+<section class="slide" aria-hidden="true"><img src="slides/slide-13.jpg" alt="Original Gospel presentation PDF slide 13 of 20"  loading="lazy"></section>
+<section class="slide" aria-hidden="true"><img src="slides/slide-14.jpg" alt="Original Gospel presentation PDF slide 14 of 20"  loading="lazy"></section>
+<section class="slide" aria-hidden="true"><img src="slides/slide-15.jpg" alt="Original Gospel presentation PDF slide 15 of 20"  loading="lazy"></section>
+<section class="slide" aria-hidden="true"><img src="slides/slide-16.jpg" alt="Original Gospel presentation PDF slide 16 of 20"  loading="lazy"></section>
+<section class="slide" aria-hidden="true"><img src="slides/slide-17.jpg" alt="Original Gospel presentation PDF slide 17 of 20"  loading="lazy"></section>
+<section class="slide" aria-hidden="true"><img src="slides/slide-18.jpg" alt="Original Gospel presentation PDF slide 18 of 20"  loading="lazy"></section>
+<section class="slide" aria-hidden="true"><img src="slides/slide-19.jpg" alt="Original Gospel presentation PDF slide 19 of 20"  loading="lazy"></section>
+<section class="slide" aria-hidden="true"><img src="slides/slide-20.jpg" alt="Original Gospel presentation PDF slide 20 of 20"  loading="lazy"></section>
 </main>
-<div class="track"><div class="fill" id="fill"></div></div>
-<footer class="footer"><div class="hint">← → Navigate · Space next · F fullscreen · Home / End</div><div class="controls"><button class="ctrl" id="prev" aria-label="Previous slide">←</button><span class="counter" id="counter">01 / 20</span><button class="ctrl" id="next" aria-label="Next slide">Next →</button><button class="ctrl" id="full" aria-label="Toggle fullscreen">⛶</button></div></footer>
+<div class="progress" aria-hidden="true"><span id="progress"></span></div>
+<footer class="footer">
+<div class="hint">← → Navigate · Space next · F fullscreen · Home / End</div>
+<div class="controls">
+<button id="prev" type="button" aria-label="Previous slide">← Back</button>
+<span class="counter" id="counter" aria-live="polite">01 / 20</span>
+<button id="next" type="button" aria-label="Next slide">Next →</button>
+<button id="full" type="button" aria-label="Toggle fullscreen">⛶</button>
+</div>
+</footer>
 <script>
-(()=>{const slides=[...document.querySelectorAll('.slide')],fill=document.getElementById('fill'),counter=document.getElementById('counter'),prev=document.getElementById('prev'),next=document.getElementById('next');let i=0,touchX=0;
-function show(n){i=Math.max(0,Math.min(slides.length-1,n));slides.forEach((s,k)=>{s.classList.toggle('active',k===i);s.setAttribute('aria-hidden',k!==i)});counter.textContent=String(i+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');fill.style.width=((i+1)/slides.length*100)+'%';prev.disabled=i===0;next.disabled=i===slides.length-1;document.title=slides[i].dataset.title+' | Whose Hands Is It In?';}
-prev.addEventListener('click',()=>show(i-1));next.addEventListener('click',()=>show(i+1));document.getElementById('full').addEventListener('click',()=>{if(!document.fullscreenElement)document.documentElement.requestFullscreen?.();else document.exitFullscreen?.()});
-document.addEventListener('keydown',e=>{if(['ArrowRight',' ','PageDown'].includes(e.key)){e.preventDefault();show(i+1)}else if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();show(i-1)}else if(e.key==='Home')show(0);else if(e.key==='End')show(slides.length-1);else if(e.key.toLowerCase()==='f')document.getElementById('full').click()});
-document.addEventListener('touchstart',e=>touchX=e.changedTouches[0].screenX,{passive:true});document.addEventListener('touchend',e=>{const dx=e.changedTouches[0].screenX-touchX;if(Math.abs(dx)>55)show(i+(dx<0?1:-1))},{passive:true});
-show(0);
-})();
+(()=>{const slides=[...document.querySelectorAll('.slide')],counter=document.getElementById('counter'),bar=document.getElementById('progress'),prev=document.getElementById('prev'),next=document.getElementById('next');let current=0,touchStart=0;
+function show(n){current=Math.max(0,Math.min(slides.length-1,n));slides.forEach((s,i)=>{s.classList.toggle('active',i===current);s.setAttribute('aria-hidden',String(i!==current));});counter.textContent=String(current+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');bar.style.width=((current+1)/slides.length*100)+'%';prev.disabled=current===0;next.disabled=current===slides.length-1;document.title='Slide '+(current+1)+' | Whose Hands Is It In';}
+prev.addEventListener('click',()=>show(current-1));next.addEventListener('click',()=>show(current+1));
+document.getElementById('full').addEventListener('click',()=>{if(!document.fullscreenElement)document.documentElement.requestFullscreen?.();else document.exitFullscreen?.();});
+document.addEventListener('keydown',e=>{if(['ArrowRight',' ','PageDown'].includes(e.key)){e.preventDefault();show(current+1);}else if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();show(current-1);}else if(e.key==='Home')show(0);else if(e.key==='End')show(slides.length-1);else if(e.key.toLowerCase()==='f')document.getElementById('full').click();});
+document.addEventListener('touchstart',e=>touchStart=e.changedTouches[0].screenX,{passive:true});
+document.addEventListener('touchend',e=>{const dx=e.changedTouches[0].screenX-touchStart;if(Math.abs(dx)>55)show(current+(dx<0?1:-1));},{passive:true});
+show(0);})();
 </script>
-</body></html>
+</body>
+</html>
