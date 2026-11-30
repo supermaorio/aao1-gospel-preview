@@ -1,0 +1,1 @@
+Upload the 20 original slide JPG files from aao1-gospel-original-slides.zip into this folder. Keep the filenames slide-01.jpg through slide-20.jpg.
